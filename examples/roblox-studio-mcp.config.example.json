@@ -1,0 +1,8 @@
+{
+  "port": 7357,
+  "mcpPath": "/mcp",
+  "readOnly": false,
+  "dangerousToolsEnabled": false,
+  "confirmationMode": "explicit",
+  "debug": true
+}
